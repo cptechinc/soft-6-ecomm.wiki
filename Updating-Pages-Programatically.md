@@ -9,13 +9,13 @@ So for all family pages that are under the category paints we will change the fa
 
 Processwire will let you to this programmatically
 
-$paints = $pages->get('/products/paints-stains/paints')->children('template=family-page');
+`$paints = $pages->get('/products/paints-stains/paints')->children('template=family-page');`
 
 Then you can go through them 
 
-foreach ($paints as $paint) {
-  $paint->of(false);
-  $paint->familyid = "$paint->name-paints";
-  $paint->save();
-}
+`foreach ($paints as $paint) {`
+  `$paint->of(false);`
+  `$paint->familyid = "$paint->name-paints";`
+  `$paint->save();`
+`}`
 
