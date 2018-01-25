@@ -13,10 +13,11 @@ Processwire will let you to this programmatically
 
 Then you can go through them 
 
-** foreach ($paints as $paint) {
+```
+foreach ($paints as $paint) {
   $paint->of(false);
   $paint->familyid = "$paint->name-paints";
   $paint->save();
 }
-**
+```
 
